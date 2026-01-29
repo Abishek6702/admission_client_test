@@ -1,0 +1,123 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap");
+@import "tailwindcss";
+
+body{
+  font-family: "Roboto", sans-serif;
+}
+::-webkit-scrollbar {
+  width: 7px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background:#0b56a4;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background:#0b56a4;
+
+}
+
+.playfair {
+  font-family: "Playfair";
+}
+.roboto {
+  font-family: "Roboto", sans-serif;
+}
+::-webkit-inner-spin-button{
+  display: none;
+}
+.tint {
+  background-color: rgba(0, 0, 0, 0.493);
+}
+.tint1 {
+  background-color: rgba(0, 0, 0, 0.801);
+}
+
+.overlay-gradient {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    to bottom right,
+    rgb(1, 1, 0.3),
+    rgba(255, 255, 255, 0.2)
+  );
+  z-index: 1;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.19);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(31px);
+  border-radius: 20px;
+}
+
+.custom-scroll::-webkit-scrollbar {
+  display: block;
+  width: 6px;
+  
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background-color: #0B56A4;
+  border-radius: 4px;
+  min-height: 20px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background-color: rgba(128, 128, 128, 0.5);
+  border-radius:4px ;
+}
+
+.s{
+  background-color: #0b55a42c;
+}
+
+.loader {
+width: 100px;
+aspect-ratio: 1.154;
+position: relative;
+background: conic-gradient(from 120deg at 50% 64%,#0000, #0B56A4 1deg 120deg,#0000 121deg);
+animation: l27-0 1.5s infinite cubic-bezier(0.3,1,0,1);
+}
+.loader:before,
+.loader:after {
+content:'';
+position: absolute;
+inset:0;
+background:inherit;
+transform-origin: 50% 66%;
+animation: l27-1 1.5s infinite;
+}
+.loader:after {
+--s:-1;
+}
+@keyframes l27-0 {
+0%,30% {transform: rotate(0)}
+70% {transform: rotate(120deg)}
+70.01%,100% {transform: rotate(360deg)}
+}
+@keyframes l27-1 {
+0%{transform: rotate(calc(var(--s,1)*120deg)) translate(0)}
+30%,70% {transform: rotate(calc(var(--s,1)*120deg)) translate(calc(var(--s,1)*-5px),10px)}
+100%{transform: rotate(calc(var(--s,1)*120deg)) translate(0)}
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.bg-login {
+  background-image: url('/src/assets/Union.svg'), url('/src/assets/Vector.svg');
+  background-repeat: no-repeat, no-repeat;
+  background-position: left top, right bottom; /* adjust as needed */
+  background-size: contain, contain; /* or cover if you want them stretched */
+}
